@@ -1,0 +1,26 @@
+{
+  "n_control": 20000,
+  "n_treatment": 20000,
+  "conversions_control": 2409,
+  "conversions_treatment": 2694,
+  "rate_control": 0.1204,
+  "rate_treatment": 0.1347,
+  "rate_control_ci": [
+    0.116,
+    0.125
+  ],
+  "rate_treatment_ci": [
+    0.13,
+    0.1395
+  ],
+  "absolute_diff": 0.0142,
+  "absolute_diff_ci": [
+    0.0077,
+    0.0208
+  ],
+  "relative_lift_pct": 11.83,
+  "z_statistic": 4.2714,
+  "p_value": 1.9e-05,
+  "significant_at_05": true,
+  "achieved_statistical_power": 0.9896
+}

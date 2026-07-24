@@ -1,0 +1,10 @@
+{
+  "mean_revenue_control": 8.9,
+  "mean_revenue_treatment": 10.48,
+  "absolute_diff": 1.57,
+  "relative_lift_pct": 17.69,
+  "t_statistic": 5.5479,
+  "p_value": 0.0,
+  "significant_at_05": true,
+  "cohens_d": 0.0555
+}

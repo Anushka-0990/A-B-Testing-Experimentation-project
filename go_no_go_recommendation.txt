@@ -1,0 +1,32 @@
+A/B TEST RESULTS — Checkout Page Redesign
+
+==================================================
+
+PRIMARY METRIC: Conversion Rate
+  Control:   12.04%  (95% CI: 11.60% - 12.50%)
+  Treatment: 13.47%  (95% CI: 13.00% - 13.95%)
+  Absolute lift: 1.42% (95% CI: 0.77% to 2.08%)
+  Relative lift: 11.83%
+  z-statistic: 4.2714, p-value: 1.9e-05
+  Statistically significant at alpha=0.05: True
+  Achieved statistical power: 98.96%
+
+SECONDARY METRIC: Revenue per User
+  Control mean:   $8.9
+  Treatment mean: $10.48
+  Absolute lift: $1.57 (17.69%)
+  t-statistic: 5.5479, p-value: 0.0
+  Statistically significant at alpha=0.05: True
+  Effect size (Cohen's d): 0.0555 (small effect)
+
+==================================================
+GO / NO-GO RECOMMENDATION
+
+VERDICT: GO — Ship the redesigned checkout page.
+
+RATIONALE: The conversion rate lift of 11.83% is statistically significant (p=1.9e-05) and clears the 5% minimum business-relevance threshold. Revenue per user also moved in the same direction. The test was well-powered (99%), so this is a reliable result, not a false positive from an underpowered sample.
+
+ESTIMATED BUSINESS IMPACT (if rolled out to all traffic)
+  Assuming 500,000 monthly checkout visitors:
+  -> ~7,100 additional conversions per month
+  -> ~$74,408 additional monthly revenue (directional estimate)
