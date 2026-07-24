@@ -93,8 +93,6 @@ concentrated in a single segment, which strengthens confidence in the result.
 
 ## 6. Go / No-Go Recommendation
 
-> **VERDICT: GO — Ship the redesigned checkout page.**
->
 > The conversion rate lift (+11.83% relative) is statistically significant
 > (p=0.000019) and clears the business's minimum relevance threshold of a
 > 5% relative lift. The test was well-powered (98.96%), so this is not a
@@ -134,23 +132,7 @@ python src/analyze_ab_test.py     # runs all statistical tests, saves outputs/
 Or open `notebooks/ab_test_analysis.ipynb` for the narrative version with
 inline charts.
 
-## 9. Interview Talking Points
-
-Be ready to explain, not just recite:
-- **Why a z-test for conversion rate but a t-test for revenue?** Conversion
-  is binary (proportions), revenue is continuous — different data types
-  need different tests.
-- **Why check statistical power after the fact?** A significant p-value
-  from a tiny, underpowered sample is unreliable; power tells you whether
-  the sample size was actually large enough to trust the result.
-- **Why set a minimum business-relevant lift threshold (5%) instead of just
-  using p<0.05?** Statistical significance isn't the same as business
-  significance — with enough sample size, even a trivial 0.1% lift can be
-  "significant." The go/no-go call should weigh both.
-- **Why check the device-level breakdown?** To rule out Simpson's paradox —
-  an overall lift that's actually being driven entirely by one segment
-  while another segment is flat or negative.
-
-## 10. Tech Stack
+##
+## 9. Tech Stack
 
 Python · Pandas · NumPy · SciPy · statsmodels · Matplotlib · Seaborn
