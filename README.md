@@ -1,12 +1,7 @@
-# A/B Testing & Experimentation — Checkout Page Redesign
+# A/B Testing & Experimentation
 
 Full statistical analysis of a product experiment, from hypothesis test to a
-defensible **go / no-go business recommendation** — the kind of analysis
-analytics consulting teams (Tredence, Fractal, Tiger Analytics, Mu Sigma)
-run constantly to validate whether a product/marketing change actually
-moved the needle, or just looks like it did.
-
----
+defensible **go / no-go business recommendation** — t
 
 ## 1. Business Problem
 
@@ -159,7 +154,3 @@ Be ready to explain, not just recite:
 ## 10. Tech Stack
 
 Python · Pandas · NumPy · SciPy · statsmodels · Matplotlib · Seaborn
-
-## 11. Author
-
-Anushka Singh — B.Tech CSE (Data Science), SRM Institute of Science and Technology
